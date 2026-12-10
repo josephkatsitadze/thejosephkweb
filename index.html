@@ -101,6 +101,8 @@
     .work-card.featured { grid-column: span 2; }
     .work-card.featured .work-cat { font-size: 0.8rem; }
     .work-card.featured .work-title { font-size: 1.4rem; }
+    .work-card.lead { grid-column: 1 / -1; }
+    .work-card.lead .work-thumb { aspect-ratio: 2/1; }
 
     /* Jewellery */
     .jewellery-feature { display: grid; grid-template-columns: 1fr 1fr; gap: 5rem; align-items: center; }
@@ -184,6 +186,8 @@
     @media (max-width: 560px) {
         .work-grid { grid-template-columns: 1fr; }
         .work-card.featured { grid-column: span 1; }
+        .work-card.lead { grid-column: 1 / -1; }
+        .work-card.lead .work-thumb { aspect-ratio: 4/3; }
     }
 
     /* Back to top */
@@ -273,6 +277,11 @@
             <span>2026</span>
         </div>
         <div class="work-grid">
+
+            <a class="work-card featured lead reveal-up" href="assets/works/15-porsche-spring-escape/porsche-spring-escape.html">
+                <div class="work-thumb"><img src="assets/works/15-porsche-spring-escape/porsche-cover.webp" alt="EVENT DESIGN: Porsche — Spring Escape 2026"></div>
+                <div class="work-meta"><div class="work-cat">Event Design</div><div class="work-title">Porsche — Spring Escape 2026, Kakheti</div></div>
+            </a>
 
             <a class="work-card featured reveal-up" href="assets/works/14-lion-auction/lion-auction.html">
                 <div class="work-thumb"><img src="assets/works/14-lion-auction/lion-cover.webp" alt="EVENT DESIGN: Lion Auction — First Anniversary &amp; Live Auto Auction"></div>
